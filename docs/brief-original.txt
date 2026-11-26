@@ -1,0 +1,86 @@
+La page ne détaille qu'un ERP pour PME ivoiriennes autour de trois domaines : stocks, ventes et comptabilité commerciale, développé avec Django et PostgreSQL. Voici donc l'ensemble des fonctionnalités possibles, adaptées au contexte ivoirien. Chaque module a un repère de priorité : 🟢 MVP, 🟡 V2, 🔵 Premium.
+- 🟢 Catalogue produits : références, codes-barres, catégories, variantes (taille, couleur), unités (pièce, carton, kg, sac)
+- 🟢 Entrées, sorties et transferts de stock, avec l'historique complet des mouvements
+- 🟢 Alertes de stock minimum et de rupture
+- 🟢 Inventaire physique et ajustements, avec la cause (casse, vol, péremption)
+- 🟡 Gestion multi-entrepôts et multi-boutiques (Adjamé, Yopougon, Bouaké…)
+- 🟡 Lots, numéros de série et dates de péremption (pharmacie, agroalimentaire), avec une alerte FEFO
+- 🟡 Valorisation du stock : CMUP, FIFO, et suivi des écarts d'inventaire
+- 🟡 Conversion d'unités (1 carton = 24 pièces) et prix différents selon l'unité
+- 🔵 Scan des codes-barres depuis la caméra du téléphone
+- 🔵 Prévision des réapprovisionnements à partir de l'historique des ventes
+- 🟢 Fiches fournisseurs et historique des achats
+- 🟢 Bons de commande, puis réception totale ou partielle
+- 🟢 Factures fournisseurs et suivi des dettes
+- 🟡 Demandes de prix et comparaison des offres
+- 🟡 Calcul du coût de revient à l'importation (fret, douane, transit au port d'Abidjan)
+- 🔵 Retours fournisseurs et avoirs
+- 🟢 Devis, bon de commande, bon de livraison, facture, avoir
+- 🟢 Fiches clients (particuliers et entreprises) avec historique
+- 🟢 Paiements partiels, vente à crédit et échéancier
+- 🟢 Grilles tarifaires : détail, demi-gros, gros, revendeurs
+- 🟢 Remises (ligne, globale, par client)
+- 🟡 Facture normalisée électronique (FNE) de la DGI, à vérifier selon les obligations en vigueur
+- 🟡 Plafond de crédit par client et blocage automatique en cas de dépassement
+- 🟡 Relances d'impayés par SMS, WhatsApp ou e-mail
+- 🟡 Factures en PDF avec logo, mentions légales, RCCM et NCC
+- 🔵 Abonnements et facturation récurrente
+- 🔵 Commissions des commerciaux
+- 🟢 Interface de caisse rapide, adaptée aux écrans tactiles
+- 🟢 Tickets de caisse sur imprimante thermique
+- 🟢 Ouverture et clôture de caisse, avec le rapport Z et les écarts
+- 🟡 Mode hors ligne avec synchronisation au retour de la connexion (indispensable vu les coupures)
+- 🟡 Plusieurs caisses et plusieurs caissiers
+- 🔵 Programme de fidélité (points, cartes)
+- 🟢 Paiements en espèces, chèque, virement et Mobile Money : Orange Money, MTN MoMo, Moov Money, Wave
+- 🟡 Intégration d'agrégateurs comme CinetPay, PayDunya ou FedaPay
+- 🟡 Lien ou QR code de paiement envoyé au client
+- 🟡 Rapprochement automatique entre les paiements reçus et les factures
+- 🔵 Gestion des frais de retrait Mobile Money
+- 🟢 Journal des ventes, des achats, de la caisse et de la banque
+- 🟢 Plan comptable SYSCOHADA révisé
+- 🟢 Gestion de la TVA (18 % et taux réduits) et déclaration de TVA préremplie
+- 🟡 Écritures générées automatiquement depuis les ventes et les achats
+- 🟡 Grand livre, balance, balances âgées clients et fournisseurs
+- 🟡 Rapprochement bancaire
+- 🟡 Retenues spécifiques (AIRSI, précompte), à paramétrer
+- 🔵 Bilan, compte de résultat, TAFIRE et états financiers OHADA
+- 🔵 Export vers les cabinets comptables (Sage, Excel)
+- 🟢 Saisie des dépenses (loyer, CIE, SODECI, carburant, transport)
+- 🟢 Solde par compte : caisse, banque, chaque portefeuille Mobile Money
+- 🟡 Prévisionnel de trésorerie
+- 🟡 Photo des justificatifs depuis le téléphone
+- 🟢 Chiffre d'affaires du jour, de la semaine et du mois, marge brute
+- 🟢 Meilleurs produits, meilleurs clients, produits dormants
+- 🟡 Rentabilité par produit, par boutique et par vendeur
+- 🟡 Export en Excel et en PDF
+- 🔵 Rapport quotidien envoyé automatiquement au gérant par WhatsApp
+- 🔵 Assistant IA (« Combien j'ai vendu de riz ce mois ? »)
+- 🟡 Fiches employés et pointage
+- 🔵 Paie avec cotisations CNPS, ITS et bulletins de paie
+- 🔵 Avances sur salaire
+- 🟡 Suivi des livraisons et des livreurs
+- 🟡 Paiement à la livraison avec encaissement par le livreur
+- 🔵 Intégration avec les sociétés de livraison locales
+- 🟢 Rôles et permissions fines (gérant, caissier, magasinier, comptable)
+- 🟢 Journal d'audit : qui a modifié quoi, et quand (essentiel contre la fraude interne)
+- 🟢 Multi-entreprise (multi-tenant SaaS)
+- 🟡 Authentification à deux facteurs et connexion par code OTP envoyé par SMS
+- 🟡 Sauvegardes automatiques et export des données
+- 🔵 Validation obligatoire des remises importantes ou des annulations de vente
+- 🟢 Inscription en libre-service et essai gratuit
+- 🟢 Formules d'abonnement (par nombre de boutiques, d'utilisateurs ou de modules), payables en Mobile Money
+- 🟡 Accompagnement à la prise en main et import des produits depuis Excel
+- 🟡 Support intégré (chat, WhatsApp)
+- 🔵 Programme de parrainage et revendeurs
+- 🔵 API publique et webhooks
+- 🟢 Interface responsive (le site parle déjà d'un usage « du grand écran au creux de la main »)
+- 🟡 Application installable (PWA) qui fonctionne hors ligne
+- 🔵 Mini-boutique en ligne synchronisée avec le stock
+- 🔵 Catalogue WhatsApp Business et commandes reçues par WhatsApp
+- 🔵 Pharmacie : péremptions, ordonnances
+- 🔵 Quincaillerie et BTP : ventes au mètre ou au kilo
+- 🔵 Restaurant : tables, cuisine, recettes et ingrédients
+- 🔵 Distribution et grossiste : tournées, dépôts, emballages consignés (bouteilles, casiers)
+- 🔵 Boutique de mode : tailles et couleurs
+Pour se démarquer en Côte d'Ivoire, quatre points comptent le plus : le Mobile Money intégré, le mode hors ligne, la conformité DGI et SYSCOHADA, et le suivi des ventes à crédit et des relances WhatsApp. Ce sont les vrais problèmes des commerçants locaux, et les ERP étrangers les traitent mal.
