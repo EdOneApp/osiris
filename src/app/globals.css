@@ -3329,3 +3329,8 @@ footer > .fine {
     font-size: 12px;
   }
 }
+.orbit-label,
+.hero-float,
+.phone-sticky {
+  pointer-events: none;
+}
